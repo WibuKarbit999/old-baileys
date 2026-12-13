@@ -1,6 +1,6 @@
 {
   "name": "baileys",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Custom Baileys WhatsApp Multi-Device library with WA Web 1058071693 proto, integrated MessageBuilder, interactive messages, VoIP, chat themes, and carousel/native-flow helpers.",
   "main": "src/index.js",
   "types": "src/index.d.ts",
